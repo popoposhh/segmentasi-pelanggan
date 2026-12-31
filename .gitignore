@@ -1,0 +1,7 @@
+analisis/data/
+analisis/01_preprocessing/clean_transactions.csv
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+dashboard/config/database.local.php

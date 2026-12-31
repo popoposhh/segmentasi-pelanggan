@@ -1,0 +1,70 @@
+/**
+ * assets/css/variables.css
+ * ------------------------------------------------------------------
+ * Design tokens -- SATU-SATUNYA tempat warna, font, radius, dan
+ * shadow didefinisikan. File CSS lain hanya memakai var(--...),
+ * tidak pernah menulis kode warna baru secara langsung.
+ *
+ * Sistem warna dipisah jadi dua kelompok yang FUNGSINYA berbeda:
+ *   1. --dim-*    : identitas 3 dimensi RFM, dipakai KONSISTEN di
+ *                   seluruh dashboard setiap kali merepresentasikan
+ *                   Recency / Frequency / Monetary secara spesifik.
+ *   2. --status-* : makna status umum (positif/warning/netral),
+ *                   dipakai untuk cluster atau segmen yang
+ *                   "aktif/tinggi" vs "lama/rendah" vs "menengah".
+ * ------------------------------------------------------------------
+ */
+
+:root {
+    /* --- Struktur & permukaan --- */
+    --color-ink:        #10192B; /* sidebar, teks judul paling gelap */
+    --color-ink-soft:   #1B2743; /* hover di atas sidebar gelap */
+    --color-bg:         #F3F5FA; /* latar area konten */
+    --color-surface:    #FFFFFF; /* kartu */
+    --color-border:     #E3E7F0;
+    --color-border-soft:#EDEFF5;
+
+    /* --- Teks --- */
+    --color-text:        #16202E;
+    --color-text-muted:  #62708A;
+    --color-text-faint:  #94A0B8;
+    --color-on-ink:      #F5F7FC;
+    --color-on-ink-muted:#96A2C2;
+
+    /* --- Aksen utama (interaktif: link, tombol, item aktif) --- */
+    --color-primary:      #2F5FE0;
+    --color-primary-soft: #E8EDFC;
+
+    /* --- Identitas dimensi RFM (dipakai konsisten di seluruh dashboard) --- */
+    --dim-recency:      #2F6FED; /* biru   -> Recency   */
+    --dim-frequency:    #12876B; /* teal   -> Frequency */
+    --dim-monetary:     #C97A2B; /* amber  -> Monetary  */
+
+    --dim-recency-soft:   #E8F0FE;
+    --dim-frequency-soft: #E5F5F1;
+    --dim-monetary-soft:  #FBEEE0;
+
+    /* --- Status semantik (aktif/tinggi vs lama/rendah vs menengah) --- */
+    --status-positive:      #12876B;
+    --status-positive-soft: #E5F5F1;
+    --status-warning:       #C97A2B;
+    --status-warning-soft:  #FBEEE0;
+    --status-neutral:       #7C8798;
+    --status-neutral-soft:  #EEF0F4;
+
+    /* --- Tipografi --- */
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* --- Radius & bayangan (dipakai konsisten, tidak per-komponen beda) --- */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+
+    --shadow-card: 0 1px 2px rgba(16, 25, 43, 0.04), 0 6px 20px rgba(16, 25, 43, 0.05);
+    --shadow-modal: 0 20px 60px rgba(16, 25, 43, 0.25);
+
+    /* --- Layout --- */
+    --sidebar-width: 272px;
+    --content-max-width: 1180px;
+}

@@ -1,0 +1,50 @@
+{
+  "comparison": {
+    "chi_square": 7171.01,
+    "dof": 21,
+    "cramers_v": 0.6377,
+    "ari_rulebased_vs_kmeans": 0.3288,
+    "kombinasi_terbesar": "BBB x Cluster 3 = 1501 customer"
+  },
+  "sensitivity": {
+    "monetary_nol_ari": 0.9587,
+    "outlier_ari": 0.8276
+  },
+  "naive_bayes": {
+    "accuracy": 0.9175,
+    "precision_macro": 0.93,
+    "recall_macro": 0.8977,
+    "f1_macro": 0.9091,
+    "precision_weighted": 0.921,
+    "recall_weighted": 0.9175,
+    "f1_weighted": 0.9161,
+    "confusion_matrix": [
+      [
+        131,
+        48,
+        0,
+        0
+      ],
+      [
+        3,
+        340,
+        23,
+        7
+      ],
+      [
+        0,
+        7,
+        285,
+        4
+      ],
+      [
+        0,
+        5,
+        0,
+        323
+      ]
+    ],
+    "n_train": 4702,
+    "n_test": 1176
+  }
+}
